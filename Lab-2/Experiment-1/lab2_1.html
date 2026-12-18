@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+
+  <!-- 1. Google Fonts Link (Poppins) -->
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <!-- 2. Font Awesome v4 Icons Link -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(45deg, #21d4fd 0%, #b721ff 100%);
+      padding: 20px;
+    }
+
+    .login-box {
+      background: #ffffff;
+      width: 100%;
+      max-width: 390px;
+      border-radius: 10px;
+      padding: 45px 40px 35px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .login-box h1 {
+      text-align: center;
+      font-size: 32px;
+      font-weight: 700;
+      color: #333333;
+      margin-bottom: 35px;
+    }
+
+    .input-group {
+      margin-bottom: 22px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: #333333;
+      margin-bottom: 6px;
+    }
+
+    .input-field {
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid #e6e6e6;
+      padding-bottom: 8px;
+    }
+
+    .input-field i {
+      color: #adadad;
+      font-size: 16px;
+      margin-right: 12px;
+    }
+
+    .input-field input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+      color: #333333;
+    }
+
+    .input-field input::placeholder {
+      color: #adadad;
+    }
+
+    .forgot-link {
+      text-align: right;
+      margin-top: -12px;
+      margin-bottom: 28px;
+    }
+
+    .forgot-link a {
+      font-size: 12px;
+      color: #666666;
+      text-decoration: none;
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 13px;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(90deg, #00dbde 0%, #fc00ff 100%);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    .social-section {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .social-section p {
+      font-size: 12px;
+      color: #666666;
+      margin-bottom: 16px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .social-icons img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .bottom-signup {
+      text-align: center;
+      margin-top: 65px;
+    }
+
+    .bottom-signup p {
+      font-size: 12px;
+      color: #666666;
+      margin-bottom: 8px;
+    }
+
+    .bottom-signup a {
+      font-size: 12px;
+      font-weight: 600;
+      color: #333333;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h1>Login</h1>
+
+    <form action="#">
+      <!-- Username with Font Awesome Icon -->
+      <div class="input-group">
+        <label for="username">Username</label>
+        <div class="input-field">
+          <i class="fa fa-user-o"></i>
+          <input type="text" id="username" placeholder="Type your username" required>
+        </div>
+      </div>
+
+      <!-- Password with Font Awesome Icon -->
+      <div class="input-group">
+        <label for="password">Password</label>
+        <div class="input-field">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="password" placeholder="Type your password" required>
+        </div>
+      </div>
+
+      <div class="forgot-link">
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="btn-login">Login</button>
+    </form>
+
+    <!-- 3. Social Media PNG Images -->
+    <div class="social-section">
+      <p>Or Sign Up Using</p>
+      <div class="social-icons">
+        <a href="www.facebook.com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcpKek3H47386EeCMYJyst94L3PO58J8d8_O8Ot9-Qg&s=10" alt="Facebook"></a>
+        <a href="www.twitter.com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9fLWIwl3kXbJdwImYmK7Wb8b4TOJrGvNweH0UN6obew&s" alt="Twitter"></a>
+        <a href="www.google.com"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3XEtr58IFkgYoSOnGAd-nR2LN2amCeWFu2D5rBqYRcg&s=10" alt="Google"></a>
+      </div>
+    </div>
+
+    <div class="bottom-signup">
+      <p>Or Sign Up Using</p>
+      <a href="#">SIGN UP</a>
+    </div>
+  </div>
+
+</body>
+</html>
