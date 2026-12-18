@@ -1,0 +1,159 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Roboto', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.card {
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    overflow: hidden;
+    width: 540px;
+    max-width: 100%;
+    background-color: #fff;
+}
+
+.card-header {
+    height: 308px;
+    background-color: #f1f2f4;
+}
+
+.card-header img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    display: block;
+}
+
+.card-content {
+    background-color: #fff;
+    padding: 35px;
+}
+
+.card-title {
+    height: 28px;
+    margin: 0;
+    font-size: 25px;
+}
+
+.card-excerpt {
+    color: #777;
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 18px 0 28px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+}
+
+.profile-img {
+    border-radius: 50%;
+    overflow: hidden;
+    height: 72px;
+    width: 72px;
+    flex-shrink: 0;
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 18px;
+    width: 150px;
+    gap: 8px;
+}
+
+.author-info small {
+    color: #aaa;
+    font-size: 15px;
+}
+
+/* Skeleton Loading Animation */
+
+.animated-bg {
+    background-image: linear-gradient(
+        to right,
+        #f6f7f8 0%,
+        #edeef1 10%,
+        #f6f7f8 20%,
+        #f6f7f8 100%
+    );
+
+    background-size: 200% 100%;
+    animation: bgPos 1s linear infinite;
+}
+
+.animated-bg-text {
+    border-radius: 50px;
+    display: inline-block;
+    margin: 0;
+    height: 14px;
+    width: 100%;
+}
+
+.card-title.animated-bg-text {
+    height: 30px;
+    width: 75%;
+}
+
+.card-excerpt .animated-bg-text {
+    margin-bottom: 12px;
+}
+
+.author-info .animated-bg-text {
+    width: 130px;
+}
+
+.author-info small.animated-bg-text {
+    width: 105px;
+}
+
+@keyframes bgPos {
+    0% {
+        background-position: 50% 0;
+    }
+
+    100% {
+        background-position: -150% 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .card-header {
+        height: 250px;
+    }
+
+    .card-content {
+        padding: 25px;
+    }
+
+    .card-title {
+        font-size: 22px;
+    }
+
+    .card-excerpt {
+        font-size: 17px;
+    }
+}
