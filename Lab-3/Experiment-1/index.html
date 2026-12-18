@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expanding Image Panels</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f5f5;
+    }
+
+    .container {
+      display: flex;
+      width: 90vw;
+      max-width: 1100px;
+    }
+
+    .panel {
+      height: 80vh;
+      flex: 0.5;
+      margin: 10px;
+      border-radius: 50px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      cursor: pointer;
+      position: relative;
+      transition: flex 700ms ease-in;
+      overflow: hidden;
+    }
+
+    .panel h3 {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      margin: 0;
+      font-size: 24px;
+      opacity: 0;
+      transition: opacity 300ms ease-in 400ms;
+    }
+
+    .panel.active {
+      flex: 5;
+    }
+
+    .panel.active h3 {
+      opacity: 1;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        width: 100vw;
+      }
+
+      .panel {
+        margin: 5px;
+      }
+
+      /* Hide the last two panels on narrow screens */
+      .panel:nth-of-type(4),
+      .panel:nth-of-type(5) {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="panel active" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLUwrNVGa4SJWfCJkhY-8nnpkvEG7zj2hErJCji34DhA&s=10')">
+      <h3>Mountains - Clouds</h3>
+    </div>
+
+    <div class="panel" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgwZS-ErZkkXGiH7VaQFPX09MFd6zv_GAXg2C7qiGL9w&s=10')">
+      <h3>Forest</h3>
+    </div>
+
+    <div class="panel" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9sf4PqvoUPa1fJxUL7Nz5QxHypNptu1nrjLCoi_2iyA&s=10')">
+      <h3>Beach</h3>
+    </div>
+
+    <div class="panel" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAt92pziRSsEqzstJdqdiRxDXR99lajn2HUM41w6ryrg&s=10')">
+      <h3>City</h3>
+    </div>
+
+    <div class="panel" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKSbVAc4FvD8SnOrwQJJA7q6iG8GUy-cHlkpOWyzhSpw&s=10')">
+      <h3>Lake</h3>
+    </div>
+  </main>
+
+  <script>
+    const panels = document.querySelectorAll(".panel");
+
+    panels.forEach((panel) => {
+      panel.addEventListener("click", () => {
+        panels.forEach((item) => item.classList.remove("active"));
+        panel.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
