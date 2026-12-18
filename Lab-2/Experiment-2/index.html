@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <form class="signup-form">
+      <!-- Form Header -->
+      <div class="form-header">
+        <h1>Create Account</h1>
+      </div>
+
+      <!-- Form Body -->
+      <div class="form-body">
+        <!-- Row 1: First & Last Name -->
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="firstname" class="label-title">First name *</label>
+            <input type="text" id="firstname" class="form-input" placeholder="enter your first name" required />
+          </div>
+          <div class="form-group right">
+            <label for="lastname" class="label-title">Last name</label>
+            <input type="text" id="lastname" class="form-input" placeholder="enter your last name" />
+          </div>
+        </div>
+
+        <!-- Row 2: Email -->
+        <div class="form-group">
+          <label for="email" class="label-title">Email*</label>
+          <input type="email" id="email" class="form-input" placeholder="enter your email" required />
+        </div>
+
+        <!-- Row 3: Password & Confirm Password -->
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="password" class="label-title">Password *</label>
+            <input type="password" id="password" class="form-input" placeholder="enter your password" required />
+          </div>
+          <div class="form-group right">
+            <label for="confirm-password" class="label-title">Confirm Password *</label>
+            <input type="password" id="confirm-password" class="form-input" placeholder="enter your password again" required />
+          </div>
+        </div>
+
+        <!-- Row 4: Gender & Hobbies -->
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label class="label-title">Gender:</label>
+            <div class="input-group">
+              <label for="male"><input type="radio" name="gender" value="male" id="male"> Male</label>
+              <label for="female"><input type="radio" name="gender" value="female" id="female"> Female</label>
+            </div>
+          </div>
+          <div class="form-group right">
+            <label class="label-title">Hobbies</label>
+            <div class="input-group">
+              <label><input type="checkbox" value="Music"> Music</label>
+              <label><input type="checkbox" value="Sports"> Sports</label>
+              <label><input type="checkbox" value="Travel"> Travel</label>
+              <label><input type="checkbox" value="Movies"> Movies</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 5: Source of Income & Income -->
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label class="label-title">Source of Income</label>
+            <select class="form-input" id="level">
+              <option value="Employed">Employed</option>
+              <option value="Self-Employed">Self-Employed</option>
+              <option value="Unemployed">Unemployed</option>
+            </select>
+          </div>
+          <div class="form-group right">
+            <label for="experience" class="label-title">Income</label>
+            <div class="range-container">
+              <input type="range" min="20" max="100" step="5" value="20" id="experience" oninput="document.getElementById('range-label').innerText = this.value + 'K'">
+              <span id="range-label">20K</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 6: Profile Picture & Age -->
+        <div class="horizontal-group">
+          <div class="form-group left">
+            <label for="choose-file" class="label-title">Upload Profile Picture</label>
+            <input type="file" id="choose-file" size="80">
+          </div>
+          <div class="form-group right">
+            <label for="age" class="label-title">Age</label>
+            <input type="number" min="18" max="80" value="18" id="age" class="form-input">
+          </div>
+        </div>
+
+        <!-- Row 7: Bio -->
+        <div class="form-group">
+          <label for="bio" class="label-title">Bio</label>
+          <textarea id="bio" class="form-input" rows="4" cols="50"></textarea>
+        </div>
+      </div>
+
+      <!-- Form Footer -->
+      <div class="form-footer">
+        <button type="submit" class="btn">Create</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
